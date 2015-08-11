@@ -20,4 +20,5 @@ More dependencies (such as basemap) may be added n the future to make things wor
 * make an html image with clickable links to individual objects on SkyServer (`make_SDSS_field_mpld3(...)` -- depends on mpld3)
 
 # Known Issues
-* `plate_img.make_SDSS_field_cutout(...)` and `make_SDSS_field_mpld3(...)` will likely fail when confronted with fields that cross the R.A. = 0h meridian. This is on my list of things to fix. I may use basemap, but it might also be easier to munge the celestial coordinates into a more usable format...
+* Currently, figures are low-res, due to thumbnail size limit. It would be nice to integrate aplpy properly, so montage could fetch everything and make things look nice
+* Would also be nice to have AVM data on thumbnails
